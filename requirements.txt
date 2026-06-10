@@ -1,0 +1,11 @@
+streamlit
+networkx
+torch
+torchvision
+numpy
+pandas
+opencv-python
+joblib
+scikit-learn
+matplotlib
+
